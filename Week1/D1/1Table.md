@@ -1,0 +1,10 @@
+| Question Asked | Your Confusion/Mistake | "The Hired" Answer (Bullet Points) | Recall Tag |
+| :--- | :--- | :--- | :--- |
+| **HTTP GET vs. POST** | Missed the logging risk. Focused only on the "body." | • GET params are logged (History/Proxy/Server logs).<br>• POST params are in the body (Not logged).<br>• Never put secrets in GET. | Envelope vs. Postcard |
+| **SQLi (Error vs. Blind)** | Missed "Boolean/Time-based" terms. | • Error-Based: Returns DB errors (easy extraction).<br>• Blind: Returns generic page. Use Boolean (True/False) or Time (Sleep) to infer data. | True/False Questions |
+| **XSS (Reflected vs. Stored)** | (HIRED) Correctly identified Stored as critical. | • Reflected: Social Engineering (Single victim).<br>• Stored: Database/Persistent (Mass compromise). | Active vs. Passive |
+| **Nmap Scans (-sT vs -sS)** | Confused which one needs Root privileges. | • -sT (Connect): Asks OS to connect. No Root. Noisy.<br>• -sS (SYN): Crafts packet manually. Needs Root. Stealthy. | OS vs. Root |
+| **Linux SUID** | "The Terminology Block"<br>You knew it was "root stuff" but got stuck on the name "Set User ID." | • SUID bit (-s) runs the file as the Owner (Root).<br>• Exploit: Use the binary to spawn a shell (/bin/sh).<br>• Result: The shell inherits the Root permission. | Badge Swap / Run As Owner |
+| **Scope of Work** | (HIRED) Correctly identified legal boundaries. | • If IP is not in scope: STOP.<br>• Do not login. Document finding. Escalate to PM. | Scope is Law |
+| **IDOR** | "The Grammar Block"<br>Confused "Implementation Object" with Directory Traversal. | • IDOR: Changing a number (ID 1000 -> 1001) to access unauthorized data.<br>• Scanners miss it because they don't understand "ownership." | Database Record / Changing the Number |
+| **Encryption vs. Hashing** | Confused Hashing with Encoding; missed "Hashcat." | • Encryption: Reversible (Two-way).<br>• Hashing: One-way fingerprint.<br>• MD5 is broken because of Speed and Collisions. | One-Way Fingerprint |
